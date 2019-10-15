@@ -1,0 +1,1 @@
+http://api.emberjs.com/ember/3.12/functions/@ember%2Fcontroller/inject
