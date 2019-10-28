@@ -1,2 +1,4 @@
-Delete a pod
+###Delete a pod
+```
 kubectl delete pod podName
+```
