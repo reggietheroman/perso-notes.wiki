@@ -23,6 +23,10 @@ deb-src http://ppa.launchpad.net/ondrej/php/ubuntu bionic main
 * php7.3-xml
 * php7.3-zip
 
+```
+sudo apt-get install php7.3-cli php7.3-fpm php7.3-gd php7.3-mbstring php7.3curl php7.3-curl php7.3xml php7.3zip
+```
+
 **Other common PHP extensions**
 * php7.3-pdo
 * php7.3-mysql
