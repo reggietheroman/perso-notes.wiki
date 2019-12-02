@@ -33,7 +33,7 @@ sudo apt-get install php7.3-cli php7.3-fpm php7.3-gd php7.3-mbstring php7.3curl 
 * php7.3-bcmath
 * php7.3-json
 
-**Changes to php.ini file**
+**Changes to 7.3/fpm/php.ini file**
 ```
 upload_max_filesize = 32M // was 2M
 post_max_size = 48M //was 8M
