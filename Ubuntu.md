@@ -10,9 +10,9 @@ Ubuntu stuff
 
 ### Turning on fractional scaling on ubuntu 19
 **Without dconf editor**
-1. For X-org
+1. For X-org  
 `gsettings set org.gnome.mutter experimental-features "['x11-randr-fractional-scaling']"`
-2. For Wayland
+2. For Wayland  
 `gsettings set org.gnome.mutter experimental-features "['scale-monitor-framebuffer']"`
 
 *After running these commands if you do not notice any changes, restart your machine*
@@ -24,3 +24,9 @@ Ubuntu stuff
 2. Turn off ‘Use default value‘
 3. Set Custom value to `['x11-randr-fractional-scaling']` for Xorg
 4. For wayland, set the value to `['scale-monitor-framebuffer]`
+
+### Installing Nodejs and NPM
+1. Add the PPA  
+`curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -`
+2. Install  
+```sudo apt-get install -y nodejs```
