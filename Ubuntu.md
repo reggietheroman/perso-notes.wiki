@@ -30,3 +30,5 @@ Ubuntu stuff
 `curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -`
 2. Install  
 ```sudo apt-get install -y nodejs```
+
+*If you get errors using `npm install -g ... ` try to solve it using `sudo chown -R $(whoami) ~/.npm`*
