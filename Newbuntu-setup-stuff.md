@@ -13,3 +13,4 @@
 **ssh key**  
 `ssh-keygen`  
 `xclip -sel clip < ~/.ssh/id_rsa.pub`  
+4. tmux [config](https://gist.github.com/reggietheroman/5eadd06c34fa14257476496958a495f2)
