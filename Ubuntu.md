@@ -3,6 +3,8 @@
 Ubuntu stuff
 
 ### Installing Deb packages
+1. `sudo apt-get update` (just to be sure)
+2. `sudo apt-get install /path/to/file -f`
 
 ### Dual booting Ubuntu
 1. install the bootloader in the default disk
@@ -32,3 +34,23 @@ Ubuntu stuff
 ```sudo apt-get install -y nodejs```
 
 *If you get errors using `npm install -g ... ` try to solve it using `sudo chown -R $(whoami) ~/.npm`*
+
+### Add scroll for logitech marble mouse in ubuntu
+([source](https://help.ubuntu.com/community/Logitech_Marblemouse_USB))
+1. Locate the existing xorg.conf.d directory:  locate xorg.conf.d | grep d$ 
+2. In Ubuntu 18.04, it is located in /usr/share/X11/
+3. Edit 40-libinput.conf in that directory. (Note: Do not create your own xorg.conf.d directory as it can disable your keyboard and freeze X.)
+4. Add a new InputClass section of 40-libinput.conf using one of the example configurations below.
+5. Logout and restart X, or reboot.
+6. If editing 40-libinput.conf does not work, edit /etc/X11/xorg.conf instead. The remainder of this section refers to this as the X Configuration File.
+7. Tip: Upgrading from 18.10 to 19.04 the modified 40-libinput.conf was overwritten back to the distribution version. A solution is to create a new 39-libinput.conf with only the contents of this section. An extra precaution is to create a new directory /opt/etc and put the file there, then symlink it to the original. For my system, that was sudo ln -s /etc/x11/39-libinput.conf /usr/share/X11/xorg.conf.d/39-libinput.conf
+
+```
+Section "InputClass"  
+        Identifier  "Marble Mouse"  
+        MatchProduct "Logitech USB Trackball"  
+        Driver "libinput"  
+        Option "ScrollMethod" "button"  
+        Option "ScrollButton" "9"  
+EndSection
+```
