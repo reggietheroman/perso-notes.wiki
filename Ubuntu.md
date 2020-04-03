@@ -54,3 +54,8 @@ Section "InputClass"
         Option "ScrollButton" "9"  
 EndSection
 ```
+
+### DU for disk usage
+```
+sudo du -h -d 1 | sort -h # -h human readable, -d max depth = 1, -h sort by human readable
+```
