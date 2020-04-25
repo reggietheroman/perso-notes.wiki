@@ -8,6 +8,7 @@
   
 ---
 ### OAuth 2.0 Dance
+*These steps will be a bit different for other grant types but the general idea should be the same*
 **Step 1**  
 ```
 |             | ===[(A) Authorization Request]===> |      | 
