@@ -6,6 +6,17 @@ Ubuntu stuff
 1. `sudo apt-get update` (just to be sure)
 2. `sudo apt-get install /path/to/file -f`
 
+### Installing tarball
+1. extract the contents `tar xvzf PACKAGENAME.tar.gz`  
+*x: extract, v: verbose, z: gzip, f:use file archive*  
+2. cd into new dir
+3. run the ff in the dir
+```
+$ ./configure
+$ make
+$ sudo make install
+```
+
 ### Dual booting Ubuntu
 1. install the bootloader in the default disk
 2. create partitions for root (/), swap and for home?
