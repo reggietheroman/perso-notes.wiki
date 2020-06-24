@@ -17,6 +17,14 @@ $ make
 $ sudo make install
 ```
 
+### Scripts
+1. create a bin folder `mkdir $HOME/bin`
+2. put your script in `$HOME/bin`
+3. add the following line under `$HOME/.bashrc`
+```
+export PATH="$HOME/bin:$PATH"
+```
+
 ### Dual booting Ubuntu
 1. install the bootloader in the default disk
 2. create partitions for root (/), swap and for home?
