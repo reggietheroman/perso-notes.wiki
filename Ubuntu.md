@@ -47,12 +47,13 @@ export PATH="$HOME/bin:$PATH"
 4. For wayland, set the value to `['scale-monitor-framebuffer]`
 
 ### Installing Nodejs and NPM
-1. Add the PPA  
-`curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -`
-2. Install  
-```sudo apt-get install -y nodejs```
+Just install nvm instead
+~~1. Add the PPA~~  
+~~`curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -`~~  
+~~2. Install~~  
+~~```sudo apt-get install -y nodejs```~~  
 
-*If you get errors using `npm install -g ... ` try to solve it using `sudo chown -R $(whoami) ~/.npm`*
+~~*If you get errors using `npm install -g ... ` try to solve it using `sudo chown -R $(whoami) ~/.npm`*~~
 
 ### Add scroll for logitech marble mouse in ubuntu
 ([source](https://help.ubuntu.com/community/Logitech_Marblemouse_USB))
