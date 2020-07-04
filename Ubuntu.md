@@ -24,6 +24,16 @@ $ sudo make install
 ```
 export PATH="$HOME/bin:$PATH"
 ```
+**Sample script to start tmux with multiple windows**
+```
+#!/bin/sh
+cd ~/your/projects/directory;
+tmux new-session -d; #create a new session and detach any clients attached to the session
+tmux split-pane -v; #split the pane vertically (ctrl+b ")
+tmux split-pane -h; #split the pane horizontally (ctrl+b %)
+tmux new-window; #new window (ctrl+b c)
+tmux -2 attach-session -d; #attach to the session you just created and detach any clients attached to the session
+```
 
 ### Dual booting Ubuntu
 1. install the bootloader in the default disk
