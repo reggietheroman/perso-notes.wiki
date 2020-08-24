@@ -88,9 +88,13 @@ EndSection
 ### DU for disk usage
 ```
 sudo du -h -d 1 | sort -h # -h human readable, -d max depth = 1, -h sort by human readable
+```
+
+```
+sudo du -h -s * | sort -h # -s summarize
+```
 
 ### SSH
 ```
 ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
-```
 ```
