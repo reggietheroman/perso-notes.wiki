@@ -98,3 +98,8 @@ sudo du -h -s * | sort -h # -s summarize
 ```
 ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
 ```
+
+### Rabbitmq and erlang installation
+[erlang](https://computingforgeeks.com/how-to-install-latest-erlang-on-ubuntu-linux/) 
+  
+[rabbitmq](https://computingforgeeks.com/how-to-install-latest-rabbitmq-server-on-ubuntu-linux/)
