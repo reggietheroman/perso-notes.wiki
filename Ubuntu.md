@@ -57,7 +57,7 @@ tmux -2 attach-session -d; #attach to the session you just created and detach an
 4. For wayland, set the value to `['scale-monitor-framebuffer]`
 
 ### Installing Nodejs and NPM
-Just install nvm instead
+_Just install nvm instead_  
 ~~1. Add the PPA~~  
 ~~`curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -`~~  
 ~~2. Install~~  
@@ -98,8 +98,13 @@ sudo du -h -s * | sort -h # -s summarize
 ```
 ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
 ```
+_copy key_
+```
+xclip -sel clip < ~/.ssh/id_rsa.pub
+```
 
 ### Rabbitmq and erlang installation
 [erlang](https://computingforgeeks.com/how-to-install-latest-erlang-on-ubuntu-linux/) 
   
 [rabbitmq](https://computingforgeeks.com/how-to-install-latest-rabbitmq-server-on-ubuntu-linux/)
+
