@@ -6,3 +6,4 @@
 * ember-power-select
 * ember-composable-helpers
 * ember-changeset-validations
+* @fortawesome/ember-fontawesome
