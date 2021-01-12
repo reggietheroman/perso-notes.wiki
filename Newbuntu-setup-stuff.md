@@ -1,8 +1,9 @@
 ### To install
-1. Nodejs and npm
-2. git
-3. tmux
-4. xclip
+1. curl
+2. nvm
+3. git
+4. tmux
+5. xclip
 
 ### To setup
 1. fractional scaling (on P2)
