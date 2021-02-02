@@ -102,6 +102,10 @@ _copy key_
 ```
 xclip -sel clip < ~/.ssh/id_rsa.pub
 ```
+or
+```
+ssh-copy-id username@remote_host
+```
 
 ### Rabbitmq and erlang installation
 [erlang](https://computingforgeeks.com/how-to-install-latest-erlang-on-ubuntu-linux/) 
