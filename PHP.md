@@ -1,4 +1,6 @@
 # PHP
+**Check Version**
+`php --version`
 
 ### 7.3
 **PPA**
