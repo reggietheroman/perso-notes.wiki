@@ -18,6 +18,8 @@ $ sudo make install
 ```
 
 ### Scripts
+[Read](https://superuser.com/a/185185)
+
 1. create a bin folder `mkdir $HOME/bin`
 2. put your script in `$HOME/bin`
 3. add the following line under `$HOME/.bashrc`
