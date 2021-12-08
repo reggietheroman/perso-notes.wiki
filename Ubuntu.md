@@ -114,3 +114,7 @@ ssh-copy-id username@remote_host
   
 [rabbitmq](https://computingforgeeks.com/how-to-install-latest-rabbitmq-server-on-ubuntu-linux/)
 
+### SCP from local to server
+
+scp -i ~/.ssh/id_rsa.pub FILENAME USER@SERVER:/home/USER/FILENAME
+
